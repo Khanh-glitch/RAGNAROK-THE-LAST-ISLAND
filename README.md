@@ -11,68 +11,100 @@
 
 ## Landfall
 
-Start with a stone axe and no shelter. Cut oak for timber, decide where to sleep, and build a camp worth coming back to. A cart brings a heavier load home, but cargo needs a passable route. Picking the spot for your first roof is also picking the trips you’ll make from it.
+**Pick a route before you pick a fight.** Veyra has **81 authored places**, from Westmouth’s harbour to the raised roads of Delta Marsh, the Greyback quarries and the ash of Cinder Isle. A shorter path on the chart is not always one your loaded cart can take.
 
-<p><sub><strong>FIELD INDEX</strong> &nbsp; <a href="#landfall">01 Build</a> &nbsp;·&nbsp; <a href="#the-workbench">02 Equip</a> &nbsp;·&nbsp; <a href="#a-base-that-feeds-you">03 Grow</a> &nbsp;·&nbsp; <a href="#roads-with-consequences">04 Explore</a> &nbsp;·&nbsp; <a href="#the-cost-of-a-fight">05 Fight</a> &nbsp;·&nbsp; <a href="#when-the-island-turns">06 Leave</a></sub></p>
+<p><sub><strong>FIELD GUIDE</strong> &nbsp; <a href="#a-camp-worth-coming-back-to">Camp</a> &nbsp;·&nbsp; <a href="#fire-iron-and-old-power">Craft &amp; power</a> &nbsp;·&nbsp; <a href="#the-roads-belong-to-others">People &amp; trade</a> &nbsp;·&nbsp; <a href="#choose-the-ground-you-fight-on">Bestiary</a> &nbsp;·&nbsp; <a href="#when-the-island-turns">Ragnarok</a></sub></p>
 
-<img src="media/almanac/field-guide/oak.webp" alt="A survivor harvesting an oak tree with a stone axe in Veyra's woodland" width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/atlas-v6/field-chart-compact.webp">
+  <img src="media/almanac/atlas-v6/field-chart-wide.webp" alt="Veyra in-game field chart, with notes on Westmouth Shore, Greyback Range, Delta Marsh, Mirage Dunes and Cinder Isle" width="100%">
+</picture>
+
+## A camp worth coming back to
+
+An axe gives you Wood, Stone and Fiber. Spend them on a roof and a bed, or keep enough for a cart and another trip. **Sunroot** needs water and likes warmth; **Bitterleaf** holds up better in cold. Hunting or keeping animals gives the cooking fire another supply line when the garden cannot carry you.
+
+<img src="media/almanac/field-guide/sunroot.webp" alt="A survivor tends Sunroot plots by a player-built coastal shelter in the game" width="100%">
 
 <details>
-<summary><strong>See an empty shore turn into shelter</strong></summary>
+<summary><strong>See the same coast before and after building</strong></summary>
 
 <picture>
   <source media="(max-width: 640px)" srcset="media/almanac/westmouth-compact.webp">
-  <img src="media/almanac/westmouth-wide.webp" alt="Same Westmouth site and camera before and after placing shelter and storage" width="100%">
+  <img src="media/almanac/westmouth-wide.webp" alt="The same Westmouth shore before and after placing shelter and storage" width="100%">
 </picture>
 
 </details>
 
-## The workbench
+## Fire, iron and old power
 
-**Two Wood become one Plank.** It burns for as long as the wood you put in, at half the carrying weight. Now the same timber has two uses: commit it to a base, or make fuel you can take with you.
+A **Furnace** turns ore into ingots. A **Research Table** turns Parts and specimens into knowledge. At the **Workbench**, two Wood become a Plank with the same burn time and half the weight. Knowing a recipe still leaves you with the work of finding what goes into it.
 
-Queue tools, armor and parts at a Workbench. Research unlocks recipe families, not the materials. An **Iron Axe** needs ingots, wood and leather; a **Leather Jerkin** reduces damage and keeps out some cold.
+Oil from a seep can go through a **Oil Refinery** into Fuel Canisters for a **Field Generator** or **Utility Motorbike**. A generator can feed equipment within reach, including a fitted Workbench. **Creator Cores** have a different cost: they spend cells from your pack; upgrades open new techniques, and worn Cores need repairs.
 
 <picture>
-  <source media="(max-width: 640px)" srcset="media/almanac/field-guide/workbench-compact.webp">
-  <img src="media/almanac/field-guide/workbench-wide.webp" alt="Native Workbench beside a recipe diagram: two Wood make one Plank with the same burn time and half the weight" width="100%">
+  <source media="(max-width: 640px)" srcset="media/almanac/atlas-v6/field-kit-compact.webp">
+  <img src="media/almanac/atlas-v6/field-kit-wide.webp" alt="Game inventory art in three groups: Stone Axe, Water Flask and Bandage for camp; Iron Axe, Leather Jerkin and Hand Cart for expeditions; Fuel Canister, Basic Energy and Ragnarok Cash for power and return" width="100%">
 </picture>
 
-## A base that feeds you
+## The roads belong to others
 
-Plant and water **Sunroot** for the warm season; **Bitterleaf** holds up better in the cold. A harvest returns the seed you planted, so adding a new plot still means finding another seed. Use a **Trail Canteen** for drinking or garden water, and cook raw food at a campfire instead of leaving each supply trip to chance. Even a poisonous Marsh Cap becomes edible once cooked through.
-
-<img src="media/almanac/field-guide/sunroot.webp" alt="Survivor tending three Sunroot garden plots alongside coastal shelter" width="100%">
-
-## Roads with consequences
-
-**A route is more than a line on the map.** At **Ranger Crossing**, stop near the residents or search a supply cache. Some sites lock useful rooms behind a powered gate; getting in costs generator fuel and buys a limited window. If you’d rather spend than search, traders have finite stock, and purchases draw on secured Ragnarok cash.
+A resident can trade, accept help or follow you as a companion. A trader’s stock is finite; a powered gate gives you only as much access time as its circuit has fuel. **Bringing Parts home, buying what you lack, and hauling what you find are different ways to solve the same shortage.**
 
 <picture>
   <source media="(max-width: 640px)" srcset="media/almanac/field-guide/ranger-compact.webp">
-  <img src="media/almanac/field-guide/ranger-wide.webp" alt="Two native views of Ranger Crossing: a resident on the road and a reachable supply cache beside a building" width="100%">
+  <img src="media/almanac/field-guide/ranger-wide.webp" alt="Two in-game views around the Ranger route: a resident on the road and a reachable supply cache" width="100%">
 </picture>
 
-## The cost of a fight
+## Choose the ground you fight on
 
-A **Vampire** can turn a supply run into a chase. A dodge-roll creates a brief opening but spends stamina, so rolling too early leaves you with less when the next hit comes. In **Tempest Lair**, read **Typhon’s** warning, roll clear and strike back before retreating. A Bandage stops bleeding, but it will not give back the distance you lost.
+The **Dusk Stray** hunts near the Ranger Hut after dark; a **Bridge Raider** can charge at Crushed Viaduct; **Reagent Ooze** leaves acid near the Old Pumping Plant. Spend stamina to roll through a tell or save it for the way out. The four optional side bosses have their own grounds and run-local rewards: taking the **Saltwick Trident** is a different decision from wearing the **Shaleheart Coreplate**.
 
-<p align="center"><img src="media/almanac/field-guide/pursuit.webp" alt="A Vampire pursuing the survivor outside a settlement" width="465"></p>
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/atlas-v6/encounters-compact.webp">
+  <img src="media/almanac/atlas-v6/encounters-wide.webp" alt="In-engine bestiary figures: Greyback Shaleheart and Saltwick Tidemarshal, plus Dusk Stray, Bridge Raider and Reagent Ooze from three regional habitats" width="100%">
+</picture>
 
-<img src="media/almanac/field-guide/typhon.webp" alt="Typhon telegraphs a wide attack in the icy Tempest Lair while the player keeps distance" width="100%">
+<details>
+<summary><strong>The other two optional encounters</strong></summary>
+
+**Oathless Ronin · Sunken Cairns:** the Ronin Nodachi.<br>
+**Pale Custodian · Argus Academy’s Sealed Archive:** the Custodian Lantern.
+
+</details>
+
+## Below the old landmarks
+
+Surtur, Aion, Anubis, Typhon, Atlas and Argus rule six different lairs. Each has its own fighting patterns and stone. The awakened forms on Day 14 bring new attacks, not just a longer health bar. You can leave Veyra without taking any of their stones.
+
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/atlas-v6/primordials-compact.webp">
+  <img src="media/almanac/atlas-v6/primordials-wide.webp" alt="The six in-engine Primordial figures: Surtur in Volcanic Core, Aion in Elderwood Sanctum, Anubis in the Necropolis, Typhon in Tempest Lair, Atlas at the Gate of Pillars and Argus Panoptes in the Hall of Eyes" width="100%">
+</picture>
 
 ## When the island turns
 
+The real-time clock runs while the game is closed. **Continue** reconciles the time away and reports what happened. At **H264** you can open sealed chests; at **H312** the Elders awaken; at **H336** the active run expires. Cut the last trip short to reach safe water, or stay for what you came to claim. The base and gear do not carry into the next run; your history and money deposited in an **Escrow Chest** do.
+
 <picture>
   <source media="(max-width: 640px)" srcset="media/almanac/run-clock-compact.svg">
-  <img src="media/almanac/run-clock.svg" alt="Run timeline: landfall at H000, sealed chests become available at H264, Elders awaken at H312, the run expires at H336" width="100%">
+  <img src="media/almanac/run-clock.svg" alt="Real-time milestones: H000 landfall, H264 sealed chests, H312 Elders awake, H336 run expires" width="100%">
 </picture>
 
-**At hour 264**, sealed chests become available. **At hour 312**, the Elders awaken. Take another trip inland, challenge an Elder or reach safe water before **hour 336**. There’s no need to beat an Elder to leave early. After the run, the base and gear are gone. Your record and the Ragnarok money you already secured carry over.
+<img src="media/almanac/atlas-v6/last-light.webp" alt="The island under Ragnarok conditions, showing the altered atmosphere over the terrain rather than a boss fight" width="100%">
 
-<img src="media/almanac/field-guide/day-fourteen.webp" alt="A Day 14 storm during Ragnarok, viewed from the Tempest Lair combat arena" width="100%">
+<details>
+<summary><strong>Eleven Fieldcraft chapters in the Journey ledger [J]</strong></summary>
 
-*Captured in staged in-game sessions across Veyra. The images show individual mechanics and locations, not one uninterrupted run.*
+**Start a foothold:** Landfall · Hearth &amp; Wall · Fire &amp; Iron · Paper &amp; Parts<br>
+**Keep it alive:** Field &amp; Flock · Beyond the Treeline · Tooth &amp; Steel · Neighbours<br>
+**Work toward an ending:** Wheels &amp; Wires · Old Power · The Last 72 Hours
+
+The ledger tracks skills and routes you discover. On return from time away, the game reconciles your saved run separately; completing Fieldcraft is not required to leave the island.
+
+</details>
+
+*The field chart and scenes are game captures. Bestiary and item plates use native game figures arranged for this guide. These are separate views of the game, not one continuous playthrough.*
 
 ## First run controls
 
