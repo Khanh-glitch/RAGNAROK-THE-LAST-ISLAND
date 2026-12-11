@@ -1,27 +1,14 @@
-<p align="right">
-  <a href="#landfall"><img src="media/almanac/nav-shelter.svg" width="100" height="32" alt="Go to the shelter and supplies section"></a>
-  <a href="#when-the-island-turns"><img src="media/almanac/nav-ragnarok.svg" width="100" height="32" alt="Go to the Ragnarok countdown"></a>
-  <a href="#first-run-controls"><img src="media/almanac/nav-controls.svg" width="100" height="32" alt="Go to first-run controls"></a>
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/cover-compact.webp">
+  <img src="media/almanac/cover.webp" alt="Ragnarok: The Last Island. Fourteen real days to build a home you can’t keep. A native in-game view of the Westmouth shelter sits beside the Black Sun artwork." width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play-mark.svg" width="20" height="20" alt=""> <strong>Play in browser</strong></a>
+  &nbsp; · &nbsp; <a href="#when-the-island-turns">The final 72 hours</a>
 </p>
 
-<a href="https://soul-of-hero.vercel.app/">
-  <picture>
-    <source media="(max-width: 640px)" srcset="media/almanac/cover-compact.webp">
-    <img src="media/almanac/cover.webp" alt="Ragnarok: The Last Island. A golden eclipse over the coast of Veyra, humanity’s last refuge." width="100%">
-  </picture>
-</a>
-
-<h1><picture><source media="(max-width: 640px)" srcset="media/almanac/lede-compact.svg"><img src="media/almanac/lede-wide.svg" alt="Build a home you can’t keep. Fourteen real days." width="100%"></picture></h1>
-
-<div align="center">
-
-**Your run lasts up to fourteen real days. The clock keeps going after you quit.**<br>
-Turn a strip of coast into a base, then choose what to risk before Ragnarok ends the run.
-
-<a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play.svg" width="258" height="57" alt="Play Ragnarok in your browser"></a><br>
-<sub>SINGLE-PLAYER PIXEL SURVIVAL &nbsp; / &nbsp; ENGLISH + TIẾNG VIỆT</sub>
-
-</div>
+<p align="center">One island, fourteen real days. The clock keeps running while you’re away.</p>
 
 ## Landfall
 
