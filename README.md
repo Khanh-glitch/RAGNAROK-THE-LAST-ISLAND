@@ -11,7 +11,7 @@
 
 ## Landfall
 
-**Pick a route before you pick a fight.** Veyra has **81 authored places**, from Westmouth’s harbour to the raised roads of Delta Marsh, the Greyback quarries and the ash of Cinder Isle. A shorter path on the chart is not always one your loaded cart can take.
+**Pick a route before you pick a fight.** Veyra has **81 authored places**, from Westmouth’s harbour to the raised roads of Delta Marsh, the Greyback quarries and the ash of Cinder Isle. A shorter path on the chart is not always one your loaded cart can take. Some places appear on the chart only after you discover them.
 
 <p><sub><strong>FIELD GUIDE</strong> &nbsp; <a href="#a-camp-worth-coming-back-to">Camp</a> &nbsp;·&nbsp; <a href="#fire-iron-and-old-power">Craft &amp; power</a> &nbsp;·&nbsp; <a href="#the-roads-belong-to-others">People &amp; trade</a> &nbsp;·&nbsp; <a href="#choose-the-ground-you-fight-on">Bestiary</a> &nbsp;·&nbsp; <a href="#when-the-island-turns">Ragnarok</a></sub></p>
 
