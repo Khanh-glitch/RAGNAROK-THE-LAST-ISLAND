@@ -4,11 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play-mark.svg" width="20" height="20" alt=""> <strong>Play in browser</strong></a>
-  &nbsp; · &nbsp; <a href="#when-the-island-turns">The final 72 hours</a>
+  <a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play-v4.svg" width="234" height="42" alt="Play Ragnarok in your browser"></a>
 </p>
 
-<p align="center">One island, fourteen real days. The clock keeps running while you’re away.</p>
+<p align="center">The clock keeps running while you’re away.<br><sub><a href="#when-the-island-turns">See what changes at hour 264</a></sub></p>
 
 ## Landfall
 
