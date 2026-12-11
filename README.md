@@ -40,7 +40,7 @@ An axe gives you Wood, Stone and Fiber. Spend them on a roof and a bed, or keep 
 
 A **Furnace** turns ore into ingots. A **Research Table** turns Parts and specimens into knowledge. At the **Workbench**, two Wood become a Plank with the same burn time and half the weight. Knowing a recipe still leaves you with the work of finding what goes into it.
 
-Oil from a seep can go through a **Oil Refinery** into Fuel Canisters for a **Field Generator** or **Utility Motorbike**. A generator can feed equipment within reach, including a fitted Workbench. **Creator Cores** have a different cost: they spend cells from your pack; upgrades open new techniques, and worn Cores need repairs.
+Oil from a seep can go through an **Oil Refinery** into Fuel Canisters for a **Field Generator** or **Utility Motorbike**. A generator can feed equipment within reach, including a fitted Workbench. **Creator Cores** have a different cost: they spend cells from your pack; upgrades open new techniques, and worn Cores need repairs.
 
 <picture>
   <source media="(max-width: 640px)" srcset="media/almanac/atlas-v6/field-kit-compact.webp">
@@ -49,7 +49,7 @@ Oil from a seep can go through a **Oil Refinery** into Fuel Canisters for a **Fi
 
 ## The roads belong to others
 
-A resident can trade, accept help or follow you as a companion. A trader’s stock is finite; a powered gate gives you only as much access time as its circuit has fuel. **Bringing Parts home, buying what you lack, and hauling what you find are different ways to solve the same shortage.**
+A resident can trade, accept help or follow you as a companion. A trader’s stock is finite. Power lets you open a gate; the circuit only stays live while its fuel lasts. **Bringing Parts home, buying what you lack, and hauling what you find are different ways to solve the same shortage.**
 
 <picture>
   <source media="(max-width: 640px)" srcset="media/almanac/field-guide/ranger-compact.webp">
@@ -68,8 +68,8 @@ The **Dusk Stray** hunts near the Ranger Hut after dark; a **Bridge Raider** can
 <details>
 <summary><strong>The other two optional encounters</strong></summary>
 
-**Oathless Ronin · Sunken Cairns:** the Ronin Nodachi.<br>
-**Pale Custodian · Argus Academy’s Sealed Archive:** the Custodian Lantern.
+**Oathless Ronin · Sunken Cairns:** the Oathless Nodachi.<br>
+**Pale Custodian · Argus Academy’s Sealed Archive:** the Archive Lantern.
 
 </details>
 
