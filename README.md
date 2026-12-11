@@ -1,5 +1,7 @@
 <p align="right">
-  <sub><a href="#gameplay"><strong>GAMEPLAY</strong></a> &nbsp; / &nbsp; <a href="#the-run-clock"><strong>THE RUN CLOCK</strong></a> &nbsp; / &nbsp; <a href="#first-run-controls">CONTROLS</a></sub>
+  <a href="#landfall"><img src="media/almanac/nav-shelter.svg" width="100" height="32" alt="Go to the shelter and supplies section"></a>
+  <a href="#when-the-island-turns"><img src="media/almanac/nav-ragnarok.svg" width="100" height="32" alt="Go to the Ragnarok countdown"></a>
+  <a href="#first-run-controls"><img src="media/almanac/nav-controls.svg" width="100" height="32" alt="Go to first-run controls"></a>
 </p>
 
 <a href="https://soul-of-hero.vercel.app/">
@@ -9,32 +11,37 @@
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play.svg" width="244" height="49" alt="Play Ragnarok in your browser"></a>
-  <br><sub>PIXEL SURVIVAL RPG &nbsp; / &nbsp; SINGLE PLAYER &nbsp; / &nbsp; ENGLISH + TIẾNG VIỆT</sub>
-</p>
+<h1><picture><source media="(max-width: 640px)" srcset="media/almanac/lede-compact.svg"><img src="media/almanac/lede-wide.svg" alt="Build a home you can’t keep. Fourteen real days." width="100%"></picture></h1>
 
 <div align="center">
 
-# Fourteen days on the last island
+**Your run lasts up to fourteen real days. The clock keeps going after you quit.**<br>
+Turn a strip of coast into a base, then choose what to risk before Ragnarok ends the run.
 
-*Build a home before the world ends*
+<a href="https://soul-of-hero.vercel.app/"><img src="media/almanac/play.svg" width="258" height="57" alt="Play Ragnarok in your browser"></a><br>
+<sub>SINGLE-PLAYER PIXEL SURVIVAL &nbsp; / &nbsp; ENGLISH + TIẾNG VIỆT</sub>
 
 </div>
 
-<a name="gameplay"></a>
-
 ## Landfall
 
-**Veyra gives you a stone axe and no shelter.** Chop timber, lay out a camp and use crafting and research stations to turn found materials into a base. Every trip into the wilderness is a choice about what to leave behind and how much you can bring home.
+**Start with a stone axe and no shelter.** Cut the first timber for a roof, make tools at your camp and use a cart to bring back heavier loads. Before you log off, choose where to rest and what to leave ready for the return trip. Your next session starts with the time that has actually passed.
 
-<img src="media/building.webp" alt="Actual gameplay: a settlement taking shape in a snowfield, with the build menu open" width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/westmouth-compact.webp">
+  <img src="media/almanac/westmouth-wide.webp" alt="The same Westmouth coast before and after building: an empty shore becomes a roofed shelter and a place to stock supplies" width="100%">
+</picture>
 
-*In-game construction on Veyra*
+*The same Westmouth shore before and after a piece-by-piece build. Staged in-game comparison.*
 
-## What lies beyond the treeline
+## When the island turns
 
-Survey unfamiliar ground, salvage useful gear, and pull heavy loads by cart. Farther from home, an Elder can turn a supply run into a fight. Read the incoming attack, dodge or use a Core ability when taking the risk is worth it.
+<picture>
+  <source media="(max-width: 640px)" srcset="media/almanac/run-clock-compact.svg">
+  <img src="media/almanac/run-clock.svg" alt="Real-time run: landfall at hour 0, sealed chests become available at hour 264, Elders awaken at hour 312, run expires at hour 336" width="100%">
+</picture>
+
+At **hour 264**, you can open sealed chests. At **hour 312**, the Elders awaken. Do you make another run inland for a chest, challenge an Elder, or get out by sea before **hour 336**? You can leave early. When the run ends, the base and gear are gone. Your record and the Ragnarok money you already secured carry over.
 
 <picture>
   <source media="(max-width: 640px)" srcset="media/typhon.webp">
@@ -42,24 +49,14 @@ Survey unfamiliar ground, salvage useful gear, and pull heavy loads by cart. Far
   <img src="media/elder-encounter.webp" alt="Actual gameplay of Typhon, a towering Elder encounter in the snow" width="100%">
 </picture>
 
-*The Elder Typhon · in-game development capture*
+*Typhon · in-game development capture, separate from the Westmouth comparison*
 
-## The run clock
-
-<img src="media/almanac/run-clock.svg" alt="Real-time run: landfall at hour 0, Ragnarok at hour 264, end at hour 336" width="100%">
-
-**Fourteen real days, not fourteen sunsets.** Ragnarok starts at **hour 264**, leaving **72 hours** in the final phase. The world accounts for elapsed real time on return, so the supplies you carry home before you close the game can matter next time you open it.
-
-<img src="media/ragnarok.webp" alt="Ragnarok-phase gameplay: a warm, dusty atmosphere over Veyra with the event state displayed in the HUD" width="100%">
-
-*Development captures show different in-game states, not a single uninterrupted run*
-
-## First-run controls
+## First run controls
 
 **Move** WASD or arrows · **Aim and attack** mouse + left click · **Interact** E · **Dodge** Space<br>
 **Inventory** I · **Craft** C · **Build** B · **Map** M · **Cart** F · **Save and settings** Esc
 
-No installation. Saves belong to your browser and site; back up before clearing site data.
+No installation or account. Saves belong to your browser and site; back up before clearing site data.
 
 **[Play in your browser ↗](https://soul-of-hero.vercel.app/)**
 
